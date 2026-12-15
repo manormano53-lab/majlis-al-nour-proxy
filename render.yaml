@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: majlis-al-nour-proxy
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NABR_API_KEY
+        sync: false
+      - key: DAILY_LIMIT_MINUTES
+        value: "15"

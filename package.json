@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "ws": "^8.23.2"
+  },
+  "description": "WebSocket proxy for مجلس النور tajweed correction — keeps the Nabr API key on the server",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "server.js",
+  "name": "majlis-al-nour-proxy",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/proxy.test.js"
+  },
+  "version": "1.0.0"
+}
